@@ -22,7 +22,7 @@ public class TodoController {
     }
 
     @GetMapping("/{id}")
-    public Todo getById(Long id) {
+    public Todo getById(@PathVariable Long id) {
         return service.getById(id);
     }
 
